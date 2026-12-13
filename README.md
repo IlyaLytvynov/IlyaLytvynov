@@ -54,7 +54,3 @@ Background: large-scale frontend platforms at Wix, team leadership, and now buil
 - **React** — [course materials](https://github.com/IlyaLytvynov/react-online-course)
 
 **YouTube — [Boring Front End](https://www.youtube.com/channel/UC2pCTrZ36PSceZYGJN16oGw)** *(archived, no longer actively maintained)* — my channel with JavaScript lessons: async/promises/async-await, Fetch API, browser modules, dev-server setup, array methods.
-
----
-
-🌐 [illialytvynov.com](https://www.illialytvynov.com/)
