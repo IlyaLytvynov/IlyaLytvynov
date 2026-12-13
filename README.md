@@ -19,7 +19,7 @@ Background: large-scale frontend platforms at Wix, team leadership, and now buil
 
 ### 🏗 Experience
 
-**[Jurly](https://jurly.pro)** — co-founder & CTO
+**[Jurly](https://jurly.pro)** — co-founder & CTO (2026 – present)
 - Two-sided legal platform for Ukraine: an AI navigator and AI legal opinions (*Jurly висновок*) for clients, plus a workspace for lawyers (*Jurly Практика*).
 - AI works over a legal base of ~242K acts in force and ~2.86M court decisions.
 - Built solo on the engineering side with AI agents — first prototype in about a week, then taken to production with a spec-driven, test-first agent workflow.
@@ -32,7 +32,7 @@ Background: large-scale frontend platforms at Wix, team leadership, and now buil
 - Earlier: Santa Editor / Wix Classic; complex migrations (Editor 1 → Editor 2).
 - ~5 years leading and growing a development team.
 
-**[ecoreps.de](https://ecoreps.de)** — Full-Stack Technical Lead (part-time) · Angular, NestJS
+**[ecoreps.de](https://ecoreps.de)** — Full-Stack Technical Lead, part-time (2022 – present) · Angular, NestJS
 - **~80% faster page loads** after a performance overhaul.
 - Migrated the app from **Angular 6 to Angular 21** and keep it current.
 - Split the frontend monolith into separate **admin and client apps**; split the backend monolith into **5 services**.
